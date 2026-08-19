@@ -7,7 +7,7 @@ Welcome to the web-pages wiki!
 
 本项目是一个以纯 HTML 为核心的网页项目，致力于提供兼容性强、响应快速的访问体验。
 
-This core language for this project is HTML, to view on many devices and the fast experience.
+This project is a pure HTML-based web project, aiming to deliver a highly compatible and responsive browsing experience.
 
 ## 现状 & Now
 
